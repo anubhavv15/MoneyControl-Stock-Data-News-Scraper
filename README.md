@@ -26,3 +26,20 @@ Code to scrap following data from moneycontrol
 
 ## [Insights from SWOT analysis](https://github.com/MageshDominator/stock-market-analyzer-python/blob/master/swot_analyzer.ipynb)
 * Gain insights from SWOT analysis data of listed companies
+
+* skills used
+* Python
+Web Scraping
+Requests
+BeautifulSoup (bs4)
+Pandas
+TQDM
+HTML Parsing
+Data Extraction & Processing
+Data Cleaning
+Exception Handling
+File Handling
+Excel Data Export
+Automation
+Object-Oriented Programming (OOP)
+Web Data Analysis
